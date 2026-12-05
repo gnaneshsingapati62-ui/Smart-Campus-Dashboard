@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Campus Dashboard">
+  <title>Smart Campus Dashboard | KLU</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">K</span>
+      <span>KLU <small>SMART CAMPUS</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#clubs">Clubs</a>
+      <a href="#announcements">Announcements</a>
+      <a href="#services">Services</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" type="button"
+      aria-label="Switch to dark mode" aria-pressed="false">
+      <span id="themeIcon">☾</span>
+      <span id="themeText">Dark mode</span>
+    </button>
+  </header>
+
+  <main id="home" class="page-shell">
+
+    <section class="welcome">
+      <p class="eyebrow">CAMPUS AT A GLANCE</p>
+      <h1>Good evening, <span>Student!</span></h1>
+      <p class="welcome-copy">
+        Stay connected with everything happening around your campus.
+      </p>
+      <div class="date-chip">● Your campus, all in one place</div>
+    </section>
+
+    <section class="dashboard-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR UNIVERSITY</p>
+          <h2>Campus Overview</h2>
+        </div>
+        <span class="live-label">● LIVE UPDATES</span>
+      </div>
+
+      <div class="dashboard-grid">
+
+        <article class="dashboard-card" id="events">
+          <div class="card-top">
+            <span class="card-icon">📅</span>
+            <span class="card-tag">UPCOMING</span>
+          </div>
+          <h3>Campus Events</h3>
+          <p class="card-number">06 <small>events</small></p>
+          <p class="card-description">
+            Technical fests, workshops and activities are coming soon.
+          </p>
+          <a class="card-link" href="#events">Explore events →</a>
+        </article>
+
+        <article class="dashboard-card" id="clubs">
+          <div class="card-top">
+            <span class="card-icon">👥</span>
+            <span class="card-tag">GET INVOLVED</span>
+          </div>
+          <h3>Student Clubs</h3>
+          <p class="card-number">12 <small>active clubs</small></p>
+          <p class="card-description">
+            Find communities that match your interests and skills.
+          </p>
+          <a class="card-link" href="#clubs">View clubs →</a>
+        </article>
+
+        <article class="dashboard-card" id="announcements">
+          <div class="card-top">
+            <span class="card-icon">📢</span>
+            <span class="card-tag">IMPORTANT</span>
+          </div>
+          <h3>Announcements</h3>
+          <p class="card-number">03 <small>new notices</small></p>
+          <p class="card-description">
+            Read the latest academic and university announcements.
+          </p>
+          <a class="card-link" href="#announcements">Read notices →</a>
+        </article>
+
+        <article class="dashboard-card" id="services">
+          <div class="card-top">
+            <span class="card-icon">🏫</span>
+            <span class="card-tag">CAMPUS HELP</span>
+          </div>
+          <h3>Campus Services</h3>
+          <p class="card-number">08 <small>services</small></p>
+          <p class="card-description">
+            Quick access to library, transport, support and facilities.
+          </p>
+          <a class="card-link" href="#services">Find services →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="notice-panel">
+      <div class="notice-symbol">✦</div>
+      <div>
+        <p class="eyebrow">CAMPUS NOTE</p>
+        <h2>Make the most of your campus experience.</h2>
+        <p>Check this dashboard regularly so you don't miss important updates.</p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 KLU Smart Campus Dashboard</span>
+      <span>Designed for a connected campus</span>
+    </footer>
+
+  </main>
+</body>
+</html>
